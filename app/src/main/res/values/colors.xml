@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="flight_midnight">#FF0E1424</color>
+    <color name="flight_panel">#FF151D33</color>
+    <color name="flight_hairline">#FF263250</color>
+    <color name="flight_cloud">#FFEEF2F8</color>
+    <color name="flight_amber">#FFFFB020</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
