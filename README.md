@@ -36,7 +36,7 @@ Most mobile AI apps are either simple chat wrappers or cloud-dependent IDEs. Cod
 | **1-Tap Deploy (GitHub Pages / Vercel / Netlify)** | Yes | Manual | Paid | No |
 
 ## Screenshots
-
+https://github.com/user-attachments/assets/d564465f-9923-4a6d-94a9-fbc5b753595a
 | AI Agent Chat & Prompt Caching | 1-Tap Deploy & Tool Calls | Official MCP Directory |
 | :---: | :---: | :---: |
 | <img src="docs/screenshots/agent-chat.jpg" alt="AI Agent Chat with markdown table and prompt caching stats" width="240" /> | <img src="docs/screenshots/deploy-sheet.jpg" alt="Agent tool calls and 1-tap deploy sheet for GitHub Pages, Vercel, and Netlify" width="240" /> | <img src="docs/screenshots/mcp-directory.jpg" alt="Official 1-tap MCP Directory with GitHub, Supabase, Vercel, Notion, Figma, and Stripe" width="240" /> |
