@@ -35,13 +35,15 @@ Most mobile AI apps are either simple chat wrappers or cloud-dependent IDEs. Cod
 | **Voice-to-Code (English / Hindi / Hinglish)** | Yes | No | No | Basic |
 | **1-Tap Deploy (GitHub Pages / Vercel / Netlify)** | Yes | Manual | Paid | No |
 
-## Demo & Screenshots
+## Screenshots
 
-> **Tip:** Replace the placeholders below with your 20-second demo GIF and 3–4 phone screenshots before publishing your first release.
-
-| AI Agent & Inline Diff | On-Device Live Preview | Official MCP & Providers |
+| AI Agent Chat & Prompt Caching | 1-Tap Deploy & Tool Calls | Official MCP Directory |
 | :---: | :---: | :---: |
-| *Add `docs/screenshots/agent-diff.png`* | *Add `docs/screenshots/live-preview.png`* | *Add `docs/screenshots/mcp-providers.png`* |
+| <img src="docs/screenshots/agent-chat.jpg" alt="AI Agent Chat with markdown table and prompt caching stats" width="240" /> | <img src="docs/screenshots/deploy-sheet.jpg" alt="Agent tool calls and 1-tap deploy sheet for GitHub Pages, Vercel, and Netlify" width="240" /> | <img src="docs/screenshots/mcp-directory.jpg" alt="Official 1-tap MCP Directory with GitHub, Supabase, Vercel, Notion, Figma, and Stripe" width="240" /> |
+
+| Projects Home | Reusable Skills Manager | Settings & Themes |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/projects-home.jpg" alt="CodePilot Projects home screen with model selector and recent projects" width="240" /> | <img src="docs/screenshots/skills-manager.jpg" alt="Reusable Skills manager with file and URL import" width="240" /> | <img src="docs/screenshots/settings.jpg" alt="Settings screen with provider status, appearance accents, and GitHub connection" width="240" /> |
 
 ## Key Features
 
